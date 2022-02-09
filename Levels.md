@@ -1,3 +1,3 @@
-# Levels
+# Locations
 
 - ULB Lecture theatre
